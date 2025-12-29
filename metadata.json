@@ -1,0 +1,5 @@
+{
+  "name": "SnowUI Dashboard",
+  "description": "A modern, clean analytics dashboard inspired by SnowUI, featuring responsive design, data visualizations with Recharts, and a three-column layout.",
+  "requestFramePermissions": []
+}
